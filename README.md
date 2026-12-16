@@ -114,6 +114,7 @@ Tools for monitoring performance, engagement, and messaging operations.
 Open-source tools and libraries for WhatsApp development.
 
 - [Baileys](https://github.com/WhiskeySockets/Baileys) — TypeScript and JavaScript WhatsApp library.
+- [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) — Node.js ordering bot using unofficial Baileys integration, SQLite carts, and optional OpenAI order extraction.
 - [whatsapp-web.js](https://github.com/pedroslopez/whatsapp-web.js) — WhatsApp Web API client.
 - [OpenWA](https://github.com/open-wa/wa-automate-nodejs) — Automation toolkit for WhatsApp.
 - [Venom Bot](https://github.com/orkestral/venom) — WhatsApp automation framework.
