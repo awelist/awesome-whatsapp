@@ -120,6 +120,7 @@ Open-source tools and libraries for WhatsApp development.
 - [Waxum](https://github.com/imtaqin/waxum) — MIT-licensed WhatsApp gateway in Rust, shipped as a single binary with a REST API and webhooks.
 - [Botpress](https://github.com/botpress/botpress) — Open-source conversational AI platform.
 - [Rasa](https://github.com/RasaHQ/rasa) — Open-source conversational AI framework.
+- [WhatsApp Chat Analyzer](https://github.com/klakhotia96/whatsapp-chat-analyzer) — Privacy-first tool that analyzes exported WhatsApp chats entirely in the browser, with message statistics and fun awards; no chat data is uploaded.
 
 ## Learning Resources
 
