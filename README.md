@@ -86,6 +86,7 @@ Customer relationship management and support platforms integrating with WhatsApp
 - [Freshdesk](https://www.freshworks.com/freshdesk/) — Customer service and support platform.
 - [Zoho CRM](https://www.zoho.com/crm/) — CRM platform with WhatsApp integrations.
 - [Intercom](https://www.intercom.com/) — Customer communication platform.
+- [TehProf Dialogs](https://dialogs.tehprof.kz/?lang=en) — Shared WhatsApp, Telegram and MAX inbox inside Bitrix24, amoCRM and Kommo, with an AI bot, WhatsApp calls and an MCP server.
 
 ## Marketing & Engagement
 
