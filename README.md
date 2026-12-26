@@ -75,6 +75,7 @@ Platforms and tools for creating automated WhatsApp experiences.
 - [Landbot](https://landbot.io/) — No-code chatbot builder.
 - [Flow XO](https://flowxo.com/) — Chatbot and workflow automation platform.
 - [Zapier](https://zapier.com/) — Workflow automation platform supporting WhatsApp integrations.
+- [Sofia](https://www.sofia-post.com/en) — WhatsApp assistant for drafting and scheduling social media posts from photos.
 
 ## CRM & Customer Support Integrations
 
