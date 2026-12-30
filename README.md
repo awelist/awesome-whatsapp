@@ -118,7 +118,7 @@ Open-source tools and libraries for WhatsApp development.
 - [Waxum](https://github.com/imtaqin/waxum) — MIT-licensed WhatsApp gateway in Rust, shipped as a single binary with a REST API and webhooks.
 - [Botpress](https://github.com/botpress/botpress) — Open-source conversational AI platform.
 - [Rasa](https://github.com/RasaHQ/rasa) — Open-source conversational AI framework.
-- [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) - Node.js WhatsApp ordering bot with Baileys integration, SQLite-backed carts, menu-based ordering, abandoned-cart recovery, and optional OpenAI integration for natural-language orders.
+- [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) — Node.js WhatsApp ordering bot with Baileys integration, SQLite-backed carts, menu-based ordering, abandoned-cart recovery, and optional OpenAI integration for natural-language orders.
 
 ## Learning Resources
 
